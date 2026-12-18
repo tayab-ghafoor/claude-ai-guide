@@ -1,284 +1,902 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Features | Claude Guide</title>
-<meta name="description" content="Claude and ChatGPT compared feature by feature, with a verdict for each.">
-<link rel="icon" href="images/logo.png" type="image/png">
-<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-bs-theme",t)}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-</head>
-<body data-bs-spy="scroll" data-bs-target="#toc" data-bs-root-margin="-90px 0px -60% 0px" tabindex="0">
-<div class="progress-top" aria-hidden="true"><span></span></div>
-<a class="skip" href="#content">Skip to content</a>
-<nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main"><div class="container"><a class="navbar-brand" href="index.html"><img class="logo-mark" src="images/logo.png" alt="" width="44" height="44"><span>Claude Guide</span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="features.html" aria-current="page">Features</a></li><li class="nav-item"><a class="nav-link" href="tutorial.html">Tutorial</a></li><li class="nav-item"><a class="nav-link" href="benefits.html">Benefits &amp; risks</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Survey <i class="bi bi-chevron-down small"></i></a><ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" href="survey.html">Take the survey</a></li><li><a class="dropdown-item" href="results.html">Results</a></li></ul></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><button class="theme-toggle" type="button" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i></button></li></ul></div></div></nav>
-<header class="page-hero"><div class="blob b1"></div><div class="blob b2"></div><div class="container"><div class="crumbs"><a href="index.html">Home</a> / Features</div><h1>Features compared one by one</h1><p class="lead">Every major ability gets its own section below. For each one we explain what Claude does, what ChatGPT does and which we would pick.</p></div></header>
-<div class="container my-5">
- <div class="row g-4 g-lg-5">
-  <aside class="col-lg-3 d-none d-lg-block">
-   <div id="toc" class="list-group toc sticky-lg-top">
-    <a class="list-group-item list-group-item-action" href="#models">1. Models</a>
-    <a class="list-group-item list-group-item-action" href="#writing">2. Writing</a>
-    <a class="list-group-item list-group-item-action" href="#coding">3. Coding</a>
-    <a class="list-group-item list-group-item-action" href="#documents">4. Files and long documents</a>
-    <a class="list-group-item list-group-item-action" href="#search">5. Search and research</a>
-    <a class="list-group-item list-group-item-action" href="#images">6. Images</a>
-    <a class="list-group-item list-group-item-action" href="#voice">7. Voice</a>
-    <a class="list-group-item list-group-item-action" href="#memory">8. Projects and memory</a>
-    <a class="list-group-item list-group-item-action" href="#building">9. Building inside the chat</a>
-    <a class="list-group-item list-group-item-action" href="#agents">10. Agents</a>
-    <a class="list-group-item list-group-item-action" href="#apps">11. Connected apps</a>
-    <a class="list-group-item list-group-item-action" href="#plans">12. Plans and pricing</a>
-    <a class="list-group-item list-group-item-action" href="#privacy">13. Privacy and trust</a>
-   </div>
-  </aside>
-  <main id="content" class="col-lg-9">
-
-   <section class="pb-4">
-    <h2 class="fw-bold">At a glance</h2>
-    <div class="table-responsive">
-     <table class="table table-compare mb-0">
-      <thead><tr><th scope="col">Feature</th><th scope="col" class="col-claude">Claude</th><th scope="col" class="col-gpt">ChatGPT</th></tr></thead>
-      <tbody>
-       <tr>
-         <td>Natural writing</td>
-         <td>Very strong</td>
-         <td>Good</td>
-      </tr>
-       <tr>
-         <td>Image generation</td><td>No</td><td>Yes</td></tr>
-       <tr>
-         <td>Voice conversations</td>
-         <td>Yes</td>
-         <td>Yes, widely praised</td>
-      </tr>
-       <tr>
-         <td>Coding tools</td>
-         <td>Claude Code</td>
-         <td>Codex</td>
-      </tr>
-       <tr>
-         <td>Build in chat</td>
-         <td>Artifacts</td>
-         <td>Canvas</td>
-      </tr>
-       <tr>
-         <td>Agent work</td>
-         <td>Cowork, Chrome, computer use</td>
-         <td>ChatGPT Work, computer use</td>
-      </tr>
-       <tr>
-         <td>Projects</td>
-         <td>Yes</td>
-         <td>Yes</td>
-      </tr>
-      </tbody>
-     </table>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Features | Claude Guide</title>
+    <meta
+      name="description"
+      content="Claude and ChatGPT compared feature by feature, with a verdict for each."
+    />
+    <link rel="icon" href="images/logo.png" type="image/png" />
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        var t =
+          localStorage.getItem("theme") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-bs-theme", t);
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#toc"
+    data-bs-root-margin="-90px 0px -60% 0px"
+    tabindex="0"
+  >
+    <div class="progress-top" aria-hidden="true"><span></span></div>
+    <a class="skip" href="#content">Skip to content</a>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"
+          ><img class="logo-mark" src="images/logo.png" alt="" width="44" height="44" /><span
+            >Claude Guide</span
+          ></a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="features.html" aria-current="page">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tutorial.html">Tutorial</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="benefits.html">Benefits &amp; risks</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                >Survey <i class="bi bi-chevron-down small"></i
+              ></a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="survey.html">Take the survey</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="results.html">Results</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+                <i class="bi bi-moon-stars"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header class="page-hero">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="container">
+        <div class="crumbs"><a href="index.html">Home</a> / Features</div>
+        <h1>Features compared one by one</h1>
+        <p class="lead">
+          Every major ability gets its own section below. For each one we explain what Claude does,
+          what ChatGPT does and which we would pick.
+        </p>
+      </div>
+    </header>
+    <div class="container my-5">
+      <div class="row g-4 g-lg-5">
+        <aside class="col-lg-3 d-none d-lg-block">
+          <div id="toc" class="list-group toc sticky-lg-top">
+            <a class="list-group-item list-group-item-action" href="#models">1. Models</a>
+            <a class="list-group-item list-group-item-action" href="#writing">2. Writing</a>
+            <a class="list-group-item list-group-item-action" href="#coding">3. Coding</a>
+            <a class="list-group-item list-group-item-action" href="#documents"
+              >4. Files and long documents</a
+            >
+            <a class="list-group-item list-group-item-action" href="#search"
+              >5. Search and research</a
+            >
+            <a class="list-group-item list-group-item-action" href="#images">6. Images</a>
+            <a class="list-group-item list-group-item-action" href="#voice">7. Voice</a>
+            <a class="list-group-item list-group-item-action" href="#memory"
+              >8. Projects and memory</a
+            >
+            <a class="list-group-item list-group-item-action" href="#building"
+              >9. Building inside the chat</a
+            >
+            <a class="list-group-item list-group-item-action" href="#agents">10. Agents</a>
+            <a class="list-group-item list-group-item-action" href="#apps">11. Connected apps</a>
+            <a class="list-group-item list-group-item-action" href="#plans"
+              >12. Plans and pricing</a
+            >
+            <a class="list-group-item list-group-item-action" href="#privacy"
+              >13. Privacy and trust</a
+            >
+          </div>
+        </aside>
+        <main id="content" class="col-lg-9">
+          <section class="pb-4">
+            <h2 class="fw-bold">At a glance</h2>
+            <div class="table-responsive">
+              <table class="table table-compare mb-0">
+                <thead>
+                  <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col" class="col-claude">Claude</th>
+                    <th scope="col" class="col-gpt">ChatGPT</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Natural writing</td>
+                    <td>Very strong</td>
+                    <td>Good</td>
+                  </tr>
+                  <tr>
+                    <td>Image generation</td>
+                    <td>No</td>
+                    <td>Yes</td>
+                  </tr>
+                  <tr>
+                    <td>Voice conversations</td>
+                    <td>Yes</td>
+                    <td>Yes, widely praised</td>
+                  </tr>
+                  <tr>
+                    <td>Coding tools</td>
+                    <td>Claude Code</td>
+                    <td>Codex</td>
+                  </tr>
+                  <tr>
+                    <td>Build in chat</td>
+                    <td>Artifacts</td>
+                    <td>Canvas</td>
+                  </tr>
+                  <tr>
+                    <td>Agent work</td>
+                    <td>Cowork, Chrome, computer use</td>
+                    <td>ChatGPT Work, computer use</td>
+                  </tr>
+                  <tr>
+                    <td>Projects</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <section id="models" class="py-5 border-bottom">
+            <h2 class="fw-bold">1. Models</h2>
+            <p class="lead">
+              The model is the brain behind the chat window. A stronger model reasons better and
+              makes fewer mistakes, but it is also slower and uses up your limits faster.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude is sold as three sizes. Haiku is fast and light, Sonnet sits in the
+                      middle, and Opus is the most capable. The current generation is Haiku 5.5,
+                      Sonnet 5.5 and Opus 5.5, with Opus 5.5 released on 22 September 2026.
+                    </p>
+                    <p class="mb-0">
+                      The advantage of this setup is that you can pick speed for quick questions and
+                      power for hard ones.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT runs on the GPT-5 line, which has moved up to GPT-5.5. Some versions
+                      offer extra thinking time for tough problems, and GPT-5.4 was reported to
+                      offer a context window of up to one million tokens.
+                    </p>
+                    <p class="mb-0">
+                      Depending on your plan, the app can choose a model for you or let you switch
+                      yourself.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> ChatGPT provides access to several built-in tools,
+              including file uploads, image generation, web search, and deep research.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/chatgpt-tools-menu.png"
+                alt="ChatGPT tools menu displaying file upload, image creation, web search, project, and deep research options."
+                class="shot"
+                width="1302"
+                height="603"
+                loading="lazy"
+              />
+              <figcaption>Figure: the tools menu in the ChatGPT message box.</figcaption>
+            </figure>
+          </section>
+          <section id="writing" class="py-5 border-bottom">
+            <h2 class="fw-bold">2. Writing and editing</h2>
+            <p class="lead">
+              This is the feature most students use first, and it is where people feel the
+              difference quickest.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Testers say Claude varies its sentence length, picks fresher transitions and
+                      avoids a repetitive rhythm. One popular Reddit thread had a top comment
+                      describing Claude's writing as more natural than GPT's.
+                    </p>
+                    <p class="mb-0">
+                      The downside shows up when you ask it to edit. It is gentle by default, so you
+                      may need to say &quot;be blunt&quot; to get tough feedback.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT writes quickly and covers almost any format, from emails to poems to
+                      lab reports. Its weak spot is a habit of agreeable filler, the kind of
+                      sentences that sound friendly but say little.
+                    </p>
+                    <p class="mb-0">
+                      With clear instructions and a sample of your own writing, the output improves
+                      a lot.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Claude for anything a human will read closely. ChatGPT
+              for fast drafts and variety. Whichever you use, rewrite the result in your own words
+              before handing it in.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/Claude_ChatGPT_comparision.jpeg"
+                alt="The same email-writing prompt answered by Claude and ChatGPT side by side"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                Claude and ChatGPT answer the same writing prompt differently.
+              </figcaption>
+            </figure>
+          </section>
+          <section id="coding" class="py-5 border-bottom">
+            <h2 class="fw-bold">3. Coding</h2>
+            <p class="lead">
+              Both can explain code, find bugs and write whole programs. The real question is where
+              you do the work.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Inside the chat, Claude can produce a working app in an Artifact next to the
+                      conversation. For bigger jobs, developers use Claude Code, a tool that works
+                      from the terminal, desktop or phone and can handle long tasks across a whole
+                      project.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      Inside the chat, ChatGPT uses canvas to edit code and preview React or HTML.
+                      For larger projects there is Codex, OpenAI's coding agent.
+                    </p>
+                    <p class="mb-0">
+                      ChatGPT also tends to have a wider range of add-ons that connect to other
+                      developer tools.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Too close to call. Reviewers agree the best coding
+              happens in Claude Code and Codex, not in the chat window, so try both on a small
+              project of your own.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/Claude_Working_terminal.webp"
+                alt="Claude working in a project interface with code and project context"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>Claude Code-style tools can work across a whole project.</figcaption>
+            </figure>
+          </section>
+          <section id="documents" class="py-5 border-bottom">
+            <h2 class="fw-bold">4. Files and long documents</h2>
+            <p class="lead">
+              Uploading a PDF, report or spreadsheet and asking questions about it is one of the
+              most useful things an assistant does.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude accepts documents and images and has a reputation for staying on top of
+                      long material. That makes it a good fit for contracts, research papers and big
+                      reports.
+                    </p>
+                    <p class="mb-0">
+                      Exact file size and message limits depend on your plan, so check before you
+                      rely on it.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT also reads PDFs, spreadsheets, documents and images, and can analyse
+                      data by running code. Its newer models support very long context, which helps
+                      with large files.
+                    </p>
+                    <p class="mb-0">Like Claude, it has limits that change by plan.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Slight edge to Claude for reading long text carefully,
+              slight edge to ChatGPT for number-heavy data work. Always spot-check answers against
+              the original file.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_file_upload.png"
+                alt="Claude interface with an uploaded PDF and a summarization request"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>Claude can answer questions about an uploaded file.</figcaption>
+            </figure>
+          </section>
+          <section id="search" class="py-5 border-bottom">
+            <h2 class="fw-bold">5. Web search and deep research</h2>
+            <p class="lead">
+              An assistant trained months ago does not know today's news, so both can look things up
+              online.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude has a web search switch for current questions and a deeper Research
+                      mode that explores many sources and writes up what it finds. Results include
+                      links so you can check them.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT has built-in search and its own deep research mode that spends several
+                      minutes gathering sources into a long report.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Both are useful starting points and neither is a
+              reliable final source. Open the links and read them before quoting anything in an
+              assignment.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_output.png"
+                alt="Claude research report with linked sources"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>Research results include a report and linked sources.</figcaption>
+            </figure>
+          </section>
+          <section id="images" class="py-5 border-bottom">
+            <h2 class="fw-bold">6. Images</h2>
+            <p class="lead">This section is the most one-sided in the whole comparison.</p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude can read and describe images you upload, such as charts, handwritten
+                      notes and screenshots. It cannot create new pictures. What it offers instead
+                      is Claude Design, which makes interactive prototypes, wireframes and graphics.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT can both understand images and generate or edit them. You can ask for
+                      a poster, a logo idea or a change to a photo, and it will make it.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> ChatGPT wins clearly. If you need pictures, nothing else
+              on this page matters as much.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_artifact.png"
+                alt="Claude Artifact application with an interactive result"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                Claude creates interactive Artifacts and prototypes; ChatGPT can generate images
+                directly.
+              </figcaption>
+            </figure>
+          </section>
+          <section id="voice" class="py-5 border-bottom">
+            <h2 class="fw-bold">7. Voice</h2>
+            <p class="lead">
+              Talking out loud is handy when your hands are busy or typing feels slow.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude has a voice mode in its app for hands-free spoken chats, and the iPhone
+                      app extends it to the car through Apple CarPlay.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT's real-time voice mode is one of its signature features. Reviewers
+                      describe the conversation as fast and natural.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> ChatGPT feels smoother for long spoken chats. Claude's
+              voice mode is perfectly usable for quick questions.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_ChatGPT.jpg"
+                alt="Laptop screen comparing Claude and ChatGPT"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                Both assistants offer spoken conversation and voice assistance.
+              </figcaption>
+            </figure>
+          </section>
+          <section id="memory" class="py-5 border-bottom">
+            <h2 class="fw-bold">8. Projects, memory and personalisation</h2>
+            <p class="lead">
+              These features save you from explaining yourself again every time you open a new chat.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude has Projects, which are folders that hold files and standing
+                      instructions. You can also set preferences for tone and format, choose writing
+                      styles, and switch on memory that learns from past chats. Memory is off until
+                      you enable it in settings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT also has Projects and Skills, plus memory and custom instructions that
+                      apply to every chat. You can build custom versions of ChatGPT for particular
+                      jobs.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Equal in practice. Both let you teach the assistant who
+              you are and what you need. Set this up once and your results improve noticeably.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_project.png"
+                alt="Claude Project workspace with instructions, memory and project files"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                Projects keep instructions and files together for repeated work.
+              </figcaption>
+            </figure>
+          </section>
+          <section id="building" class="py-5 border-bottom">
+            <h2 class="fw-bold">9. Building things inside the chat</h2>
+            <p class="lead">
+              Sometimes you want a result you can click and use, not a block of text.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Artifacts open in a panel beside the chat. You can ask for a calculator, a
+                      quiz, a dashboard or a document, then tweak it by chatting. Artifacts can also
+                      be published as a page and shared with others.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      Canvas works in a similar way. It gives you an editing space for documents and
+                      code, and it can render interactive React and HTML.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> A tie on the basics. Claude's Artifacts feel a bit
+              further along for sharing finished pages.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_artifact.png"
+                alt="A finished interactive web app created in Claude"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                An Artifact can turn a prompt into a small app people can use.
+              </figcaption>
+            </figure>
+          </section>
+          <section id="agents" class="py-5 border-bottom">
+            <h2 class="fw-bold">10. Agents that do tasks for you</h2>
+            <p class="lead">An agent does not just answer, it carries out steps on your behalf.</p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude Cowork is a desktop app for people who do not write code and want help
+                      with files and everyday work. Claude can also use a computer directly, and
+                      Claude in Chrome can browse and act on websites.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT Work, launched in July 2026, takes a task and returns finished
+                      documents and spreadsheets. ChatGPT also supports computer use.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Both do the job. Choose by habit: use the one that
+              already lives with your apps and files. Always read what an agent plans to do before
+              approving it.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_connectors.png"
+                alt="Claude connectors menu for adding and managing integrations"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                Connectors let an assistant use services and tools outside the chat.
+              </figcaption>
+            </figure>
+          </section>
+          <section id="apps" class="py-5 border-bottom">
+            <h2 class="fw-bold">11. Connected apps and add-ins</h2>
+            <p class="lead">
+              This covers how well each assistant works with the tools you already have open.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude connects to outside services and also appears inside Excel, PowerPoint,
+                      Google Docs, Sheets and Slides, and the Chrome browser. Teams can even tag
+                      Claude in Slack.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT supports connectors and custom tool integrations, which gives it wide
+                      reach across other platforms.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Claude is stronger if your day is spent in Office-style
+              apps. ChatGPT is stronger if you want to hook in unusual tools.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/Claude_Working_terminal.webp"
+                alt="Claude assistant working with project files and tools"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>Claude can be connected to office files and coding work.</figcaption>
+            </figure>
+          </section>
+          <section id="plans" class="py-5 border-bottom">
+            <h2 class="fw-bold">12. Plans and pricing</h2>
+            <p class="lead">
+              We are leaving exact prices out on purpose, because they change by country and by
+              month.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Claude has a free tier and paid personal plans, plus team and enterprise
+                      options. Developers can use the Claude API. Higher plans give more usage and
+                      access to the strongest models.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT is set up the same way: a free tier, paid personal plans, business
+                      plans and an API for developers. Paid plans unlock stronger models and more
+                      features.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Try the free tier of each first. Only pay once you hit a
+              limit that actually slows you down. Current prices are on claude.com/pricing and
+              chatgpt.com/pricing.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_login.png"
+                alt="Claude account sign-in and plan access screen"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>Both services offer free and paid account tiers.</figcaption>
+            </figure>
+          </section>
+          <section id="privacy" class="py-5 border-bottom">
+            <h2 class="fw-bold">13. Privacy and trust</h2>
+            <p class="lead">
+              You will probably paste personal or school material into these tools, so it matters
+              what happens to it.
+            </p>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 compare-card claude">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">Claude</h3>
+                    <p>
+                      Anthropic says Claude products do not show advertising. Settings let you
+                      control how your chats are used, and memory is optional.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card h-100 compare-card gpt">
+                  <div class="card-body">
+                    <h3 class="h5 compare-name">ChatGPT</h3>
+                    <p>
+                      ChatGPT also has data controls and a memory switch in settings, and you can
+                      use temporary chats for things you do not want kept.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="verdict">
+              <strong>Our verdict:</strong> Read the privacy settings in both before you start.
+              Never paste passwords, bank details or other people's private information into any
+              chatbot.
+            </div>
+            <figure class="my-4">
+              <img
+                src="images/claude_login.png"
+                alt="Claude account access screen"
+                class="shot"
+                loading="lazy"
+              />
+              <figcaption>
+                Account and privacy controls should be reviewed before sharing sensitive work.
+              </figcaption>
+            </figure>
+          </section>
+          <section class="py-5">
+            <div class="card cta-card">
+              <div class="card-body p-4 p-md-5">
+                <h2 class="fw-bold">What we would do</h2>
+                <p>
+                  If most of your work is reading and writing, start with Claude. If you need
+                  pictures, voice or lots of different tools, start with ChatGPT. Many people keep
+                  both open and switch depending on the job, and after testing them we understand
+                  why.
+                </p>
+                <a href="tutorial.html" class="btn btn-brand">Go to the tutorial</a>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
     </div>
-   </section>
-<section id="models" class="py-5 border-bottom">
- <h2 class="fw-bold">1. Models</h2>
- <p class="lead">The model is the brain behind the chat window. A stronger model reasons better and makes fewer mistakes, but it is also slower and uses up your limits faster.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude is sold as three sizes. Haiku is fast and light, Sonnet sits in the middle, and Opus is the most capable. The current generation is Haiku 5.5, Sonnet 5.5 and Opus 5.5, with Opus 5.5 released on 22 September 2026.</p><p class="mb-0">The advantage of this setup is that you can pick speed for quick questions and power for hard ones.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT runs on the GPT-5 line, which has moved up to GPT-5.5. Some versions offer extra thinking time for tough problems, and GPT-5.4 was reported to offer a context window of up to one million tokens.</p><p class="mb-0">Depending on your plan, the app can choose a model for you or let you switch yourself.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> ChatGPT provides access to several built-in tools, including file uploads, image generation, web search, and deep research.</div>
-<figure class="my-4"><img src="images/chatgpt-tools-menu.png" alt="ChatGPT tools menu displaying file upload, image creation, web search, project, and deep research options." class="shot" width="1302" height="603" loading="lazy"><figcaption>Figure: the tools menu in the ChatGPT message box.</figcaption></figure>
-</section>
-<section id="writing" class="py-5 border-bottom">
- <h2 class="fw-bold">2. Writing and editing</h2>
- <p class="lead">This is the feature most students use first, and it is where people feel the difference quickest.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Testers say Claude varies its sentence length, picks fresher transitions and avoids a repetitive rhythm. One popular Reddit thread had a top comment describing Claude's writing as more natural than GPT's.</p><p class="mb-0">The downside shows up when you ask it to edit. It is gentle by default, so you may need to say &quot;be blunt&quot; to get tough feedback.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT writes quickly and covers almost any format, from emails to poems to lab reports. Its weak spot is a habit of agreeable filler, the kind of sentences that sound friendly but say little.</p><p class="mb-0">With clear instructions and a sample of your own writing, the output improves a lot.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Claude for anything a human will read closely. ChatGPT for fast drafts and variety. Whichever you use, rewrite the result in your own words before handing it in.</div>
-<figure class="my-4"><img src="images/Claude_ChatGPT_comparision.jpeg" alt="The same email-writing prompt answered by Claude and ChatGPT side by side" class="shot" loading="lazy"><figcaption>Claude and ChatGPT answer the same writing prompt differently.</figcaption></figure>
-</section>
-<section id="coding" class="py-5 border-bottom">
- <h2 class="fw-bold">3. Coding</h2>
- <p class="lead">Both can explain code, find bugs and write whole programs. The real question is where you do the work.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Inside the chat, Claude can produce a working app in an Artifact next to the conversation. For bigger jobs, developers use Claude Code, a tool that works from the terminal, desktop or phone and can handle long tasks across a whole project.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>Inside the chat, ChatGPT uses canvas to edit code and preview React or HTML. For larger projects there is Codex, OpenAI's coding agent.</p><p class="mb-0">ChatGPT also tends to have a wider range of add-ons that connect to other developer tools.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Too close to call. Reviewers agree the best coding happens in Claude Code and Codex, not in the chat window, so try both on a small project of your own.</div>
-<figure class="my-4"><img src="images/Claude_Working_terminal.webp" alt="Claude working in a project interface with code and project context" class="shot" loading="lazy"><figcaption>Claude Code-style tools can work across a whole project.</figcaption></figure>
-</section>
-<section id="documents" class="py-5 border-bottom">
- <h2 class="fw-bold">4. Files and long documents</h2>
- <p class="lead">Uploading a PDF, report or spreadsheet and asking questions about it is one of the most useful things an assistant does.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude accepts documents and images and has a reputation for staying on top of long material. That makes it a good fit for contracts, research papers and big reports.</p><p class="mb-0">Exact file size and message limits depend on your plan, so check before you rely on it.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT also reads PDFs, spreadsheets, documents and images, and can analyse data by running code. Its newer models support very long context, which helps with large files.</p><p class="mb-0">Like Claude, it has limits that change by plan.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Slight edge to Claude for reading long text carefully, slight edge to ChatGPT for number-heavy data work. Always spot-check answers against the original file.</div>
-<figure class="my-4"><img src="images/claude_file_upload.png" alt="Claude interface with an uploaded PDF and a summarization request" class="shot" loading="lazy"><figcaption>Claude can answer questions about an uploaded file.</figcaption></figure>
-</section>
-<section id="search" class="py-5 border-bottom">
- <h2 class="fw-bold">5. Web search and deep research</h2>
- <p class="lead">An assistant trained months ago does not know today's news, so both can look things up online.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude has a web search switch for current questions and a deeper Research mode that explores many sources and writes up what it finds. Results include links so you can check them.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT has built-in search and its own deep research mode that spends several minutes gathering sources into a long report.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Both are useful starting points and neither is a reliable final source. Open the links and read them before quoting anything in an assignment.</div>
-<figure class="my-4"><img src="images/claude_output.png" alt="Claude research report with linked sources" class="shot" loading="lazy"><figcaption>Research results include a report and linked sources.</figcaption></figure>
-</section>
-<section id="images" class="py-5 border-bottom">
- <h2 class="fw-bold">6. Images</h2>
- <p class="lead">This section is the most one-sided in the whole comparison.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude can read and describe images you upload, such as charts, handwritten notes and screenshots. It cannot create new pictures. What it offers instead is Claude Design, which makes interactive prototypes, wireframes and graphics.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT can both understand images and generate or edit them. You can ask for a poster, a logo idea or a change to a photo, and it will make it.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> ChatGPT wins clearly. If you need pictures, nothing else on this page matters as much.</div>
-<figure class="my-4"><img src="images/claude_artifact.png" alt="Claude Artifact application with an interactive result" class="shot" loading="lazy"><figcaption>Claude creates interactive Artifacts and prototypes; ChatGPT can generate images directly.</figcaption></figure>
-</section>
-<section id="voice" class="py-5 border-bottom">
- <h2 class="fw-bold">7. Voice</h2>
- <p class="lead">Talking out loud is handy when your hands are busy or typing feels slow.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude has a voice mode in its app for hands-free spoken chats, and the iPhone app extends it to the car through Apple CarPlay.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT's real-time voice mode is one of its signature features. Reviewers describe the conversation as fast and natural.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> ChatGPT feels smoother for long spoken chats. Claude's voice mode is perfectly usable for quick questions.</div>
-<figure class="my-4"><img src="images/claude_ChatGPT.jpg" alt="Laptop screen comparing Claude and ChatGPT" class="shot" loading="lazy"><figcaption>Both assistants offer spoken conversation and voice assistance.</figcaption></figure>
-</section>
-<section id="memory" class="py-5 border-bottom">
- <h2 class="fw-bold">8. Projects, memory and personalisation</h2>
- <p class="lead">These features save you from explaining yourself again every time you open a new chat.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude has Projects, which are folders that hold files and standing instructions. You can also set preferences for tone and format, choose writing styles, and switch on memory that learns from past chats. Memory is off until you enable it in settings.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT also has Projects and Skills, plus memory and custom instructions that apply to every chat. You can build custom versions of ChatGPT for particular jobs.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Equal in practice. Both let you teach the assistant who you are and what you need. Set this up once and your results improve noticeably.</div>
-<figure class="my-4"><img src="images/claude_project.png" alt="Claude Project workspace with instructions, memory and project files" class="shot" loading="lazy"><figcaption>Projects keep instructions and files together for repeated work.</figcaption></figure>
-</section>
-<section id="building" class="py-5 border-bottom">
- <h2 class="fw-bold">9. Building things inside the chat</h2>
- <p class="lead">Sometimes you want a result you can click and use, not a block of text.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Artifacts open in a panel beside the chat. You can ask for a calculator, a quiz, a dashboard or a document, then tweak it by chatting. Artifacts can also be published as a page and shared with others.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>Canvas works in a similar way. It gives you an editing space for documents and code, and it can render interactive React and HTML.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> A tie on the basics. Claude's Artifacts feel a bit further along for sharing finished pages.</div>
-<figure class="my-4"><img src="images/claude_artifact.png" alt="A finished interactive web app created in Claude" class="shot" loading="lazy"><figcaption>An Artifact can turn a prompt into a small app people can use.</figcaption></figure>
-</section>
-<section id="agents" class="py-5 border-bottom">
- <h2 class="fw-bold">10. Agents that do tasks for you</h2>
- <p class="lead">An agent does not just answer, it carries out steps on your behalf.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude Cowork is a desktop app for people who do not write code and want help with files and everyday work. Claude can also use a computer directly, and Claude in Chrome can browse and act on websites.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT Work, launched in July 2026, takes a task and returns finished documents and spreadsheets. ChatGPT also supports computer use.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Both do the job. Choose by habit: use the one that already lives with your apps and files. Always read what an agent plans to do before approving it.</div>
-<figure class="my-4"><img src="images/claude_connectors.png" alt="Claude connectors menu for adding and managing integrations" class="shot" loading="lazy"><figcaption>Connectors let an assistant use services and tools outside the chat.</figcaption></figure>
-</section>
-<section id="apps" class="py-5 border-bottom">
- <h2 class="fw-bold">11. Connected apps and add-ins</h2>
- <p class="lead">This covers how well each assistant works with the tools you already have open.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude connects to outside services and also appears inside Excel, PowerPoint, Google Docs, Sheets and Slides, and the Chrome browser. Teams can even tag Claude in Slack.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT supports connectors and custom tool integrations, which gives it wide reach across other platforms.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Claude is stronger if your day is spent in Office-style apps. ChatGPT is stronger if you want to hook in unusual tools.</div>
-<figure class="my-4"><img src="images/Claude_Working_terminal.webp" alt="Claude assistant working with project files and tools" class="shot" loading="lazy"><figcaption>Claude can be connected to office files and coding work.</figcaption></figure>
-</section>
-<section id="plans" class="py-5 border-bottom">
- <h2 class="fw-bold">12. Plans and pricing</h2>
- <p class="lead">We are leaving exact prices out on purpose, because they change by country and by month.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Claude has a free tier and paid personal plans, plus team and enterprise options. Developers can use the Claude API. Higher plans give more usage and access to the strongest models.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT is set up the same way: a free tier, paid personal plans, business plans and an API for developers. Paid plans unlock stronger models and more features.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Try the free tier of each first. Only pay once you hit a limit that actually slows you down. Current prices are on claude.com/pricing and chatgpt.com/pricing.</div>
-<figure class="my-4"><img src="images/claude_login.png" alt="Claude account sign-in and plan access screen" class="shot" loading="lazy"><figcaption>Both services offer free and paid account tiers.</figcaption></figure>
-</section>
-<section id="privacy" class="py-5 border-bottom">
- <h2 class="fw-bold">13. Privacy and trust</h2>
- <p class="lead">You will probably paste personal or school material into these tools, so it matters what happens to it.</p>
- <div class="row g-4">
-  <div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body">
-   <h3 class="h5 compare-name">Claude</h3><p>Anthropic says Claude products do not show advertising. Settings let you control how your chats are used, and memory is optional.</p>
-  </div></div></div>
-  <div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body">
-   <h3 class="h5 compare-name">ChatGPT</h3><p>ChatGPT also has data controls and a memory switch in settings, and you can use temporary chats for things you do not want kept.</p>
-  </div></div></div>
- </div>
- <div class="verdict"><strong>Our verdict:</strong> Read the privacy settings in both before you start. Never paste passwords, bank details or other people's private information into any chatbot.</div>
-<figure class="my-4"><img src="images/claude_login.png" alt="Claude account access screen" class="shot" loading="lazy"><figcaption>Account and privacy controls should be reviewed before sharing sensitive work.</figcaption></figure>
-</section>
-   <section class="py-5">
-    <div class="card cta-card"><div class="card-body p-4 p-md-5">
-     <h2 class="fw-bold">What we would do</h2>
-     <p>If most of your work is reading and writing, start with Claude. If you need pictures, voice or lots of different tools, start with ChatGPT. Many people keep both open and switch depending on the job, and after testing them we understand why.</p>
-     <a href="tutorial.html" class="btn btn-brand">Go to the tutorial</a>
-    </div></div>
-   </section>
-  </main>
- </div>
-</div>
 
-<div class="container"><nav class="pager" aria-label="Previous and next page"><a class="prev" href="index.html" rel="prev"><small>Previous</small><b>&larr; Home</b></a><a class="next" href="tutorial.html" rel="next"><small>Next: From first login to expert</small><b>Tutorial &rarr;</b></a></nav></div>
-<footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-5"><h2>Claude Guide</h2><p class="mb-2">A university project that compares Claude (Anthropic) and ChatGPT (OpenAI). We are not connected to either company.</p><p class="mb-0">Menus, plans and model names change often, so always check the official sites for the latest details.</p></div><div class="col-6 col-lg-2"><h2>Learn</h2><ul><li><a href="index.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="tutorial.html">Tutorial</a></li><li><a href="benefits.html">Benefits &amp; risks</a></li></ul></div><div class="col-6 col-lg-2"><h2>Survey</h2><ul><li><a href="survey.html">Take the survey</a></li><li><a href="results.html">Results</a></li></ul></div><div class="col-lg-3"><h2>Project</h2><ul><li><a href="about.html">Team and sources</a></li><li>Applications of ICT, Fall 2026</li></ul></div></div></div></footer>
-<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/main.js"></script>
-</body>
+    <div class="container">
+      <nav class="pager" aria-label="Previous and next page">
+        <a class="prev" href="index.html" rel="prev"><small>Previous</small><b>&larr; Home</b></a
+        ><a class="next" href="tutorial.html" rel="next"
+          ><small>Next: From first login to expert</small><b>Tutorial &rarr;</b></a
+        >
+      </nav>
+    </div>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <h2>Claude Guide</h2>
+            <p class="mb-2">
+              A university project that compares Claude (Anthropic) and ChatGPT (OpenAI). We are not
+              connected to either company.
+            </p>
+            <p class="mb-0">
+              Menus, plans and model names change often, so always check the official sites for the
+              latest details.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h2>Learn</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="tutorial.html">Tutorial</a></li>
+              <li><a href="benefits.html">Benefits &amp; risks</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h2>Survey</h2>
+            <ul>
+              <li><a href="survey.html">Take the survey</a></li>
+              <li><a href="results.html">Results</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h2>Project</h2>
+            <ul>
+              <li><a href="about.html">Team and sources</a></li>
+              <li>Applications of ICT, Fall 2026</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>

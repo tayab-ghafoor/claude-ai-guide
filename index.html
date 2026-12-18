@@ -1,77 +1,565 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home | Claude Guide</title>
-<meta name="description" content="Claude vs ChatGPT: a student project comparing the two AI assistants, with a feature comparison, tutorial and survey results.">
-<link rel="icon" href="images/logo.png" type="image/png">
-<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-bs-theme",t)}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-</head>
-<body>
-<div class="progress-top" aria-hidden="true"><span></span></div>
-<a class="skip" href="#content">Skip to content</a>
-<nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main"><div class="container"><a class="navbar-brand" href="index.html"><img class="logo-mark" src="images/logo.png" alt="" width="44" height="44"><span>Claude Guide</span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li><li class="nav-item"><a class="nav-link" href="features.html">Features</a></li><li class="nav-item"><a class="nav-link" href="tutorial.html">Tutorial</a></li><li class="nav-item"><a class="nav-link" href="benefits.html">Benefits &amp; risks</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Survey <i class="bi bi-chevron-down small"></i></a><ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" href="survey.html">Take the survey</a></li><li><a class="dropdown-item" href="results.html">Results</a></li></ul></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><button class="theme-toggle" type="button" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i></button></li></ul></div></div></nav>
-<header class="home-hero"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="container"><div class="row align-items-center g-4 g-lg-5">
-<div class="col-lg-6"><span class="eyebrow"><span class="dot"></span>A student project: Claude vs ChatGPT</span>
-<h1>Claude or ChatGPT? We tried both so you don't have to <em>guess.</em></h1>
-<p class="lead mt-3">Millions of students and workers now lean on an AI assistant every day, and two names come up again and again. For this project we read the reviews, tested the tools ourselves and wrote down what actually differs between them.</p>
-<div class="d-flex flex-wrap gap-2"><a href="features.html" class="btn btn-brand btn-lg">Read the feature comparison</a><a href="tutorial.html" class="btn btn-outline-brand btn-lg">Learn how to use them</a></div>
-<ul class="hero-stats list-unstyled"><li><b class="count" data-to="13">0</b><span>features compared</span></li><li><b class="count" data-to="11">0</b><span>tutorial steps</span></li><li><b class="count" data-to="57">0</b><span>survey responses</span></li></ul></div>
-<div class="col-lg-6"><div class="hero-visual"><figure class="hero-fig"><img src="images/claude_ChatGPT.jpg" alt="A laptop screen split in two, with Claude on the left and ChatGPT on the right" class="hero-img" width="1200" height="675">
-<figcaption>Claude and ChatGPT side by side, the comparison at the heart of this project.</figcaption></figure>
-<span class="chip-float"><i class="bi bi-stars"></i>13 features compared</span>
-<aside class="insight-card" aria-label="Survey snapshot"><div class="ic-head"><strong>Survey snapshot</strong><span class="pill">57 responses</span></div>
-<div class="ic-row"><span>Have used Claude</span><b>91.2%</b></div><div class="track"><span class="fill" data-w="91.2"></span></div>
-<div class="ic-row"><span>Prefer Claude</span><b>61.4%</b></div><div class="track"><span class="fill" data-w="61.4"></span></div>
-<div class="ic-row"><span>Recommend score</span><b>7.1 / 10</b></div><div class="track"><span class="fill" data-w="71"></span></div></aside>
-</div></div></div></div></header>
-<main id="content">
-<div class="marquee" role="group" aria-label="Topics covered on this site"><div class="marquee-track"><span>Models</span><span>Writing</span><span>Coding</span><span>Files</span><span>Search</span><span>Images</span><span>Voice</span><span>Projects and memory</span><span>Artifacts</span><span>Agents</span><span>Connected apps</span><span>Plans</span><span>Privacy</span><span aria-hidden="true">Models</span><span aria-hidden="true">Writing</span><span aria-hidden="true">Coding</span><span aria-hidden="true">Files</span><span aria-hidden="true">Search</span><span aria-hidden="true">Images</span><span aria-hidden="true">Voice</span><span aria-hidden="true">Projects and memory</span><span aria-hidden="true">Artifacts</span><span aria-hidden="true">Agents</span><span aria-hidden="true">Connected apps</span><span aria-hidden="true">Plans</span><span aria-hidden="true">Privacy</span></div></div>
-<div class="container my-5 pt-lg-4">
-<section class="mb-5 pb-lg-4"><div class="row g-4 g-lg-5 align-items-start">
-<div class="col-lg-6"><span class="eyebrow">Introduction</span><h2 class="mb-3">What is <em>Claude?</em></h2>
-<p>Claude is an artificial intelligence (AI) assistant developed by an American AI company, <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>. It is a large language model, which means it has been trained on a large amount of data so that it can understand questions and reply in natural human language.</p>
-<p>You talk to Claude just like you talk to a person. It can explain ideas, write text and write computer code. Claude is available on the web, in mobile and desktop apps, and through an API for developers.</p></div>
-<div class="col-lg-6"><div class="row g-3"><div class="col-sm-6"><div class="card p-3 h-100"><ul class="icon-list mb-0"><li><i class="bi bi-lightbulb"></i><span>Answering questions and explaining difficult topics</span></li></ul></div></div><div class="col-sm-6"><div class="card p-3 h-100"><ul class="icon-list mb-0"><li><i class="bi bi-pencil-square"></i><span>Writing and editing essays, reports and emails</span></li></ul></div></div><div class="col-sm-6"><div class="card p-3 h-100"><ul class="icon-list mb-0"><li><i class="bi bi-code-slash"></i><span>Writing, fixing and explaining computer code</span></li></ul></div></div><div class="col-sm-6"><div class="card p-3 h-100"><ul class="icon-list mb-0"><li><i class="bi bi-file-earmark-text"></i><span>Summarizing lengthy documents</span></li></ul></div></div><div class="col-sm-6"><div class="card p-3 h-100"><ul class="icon-list mb-0"><li><i class="bi bi-bar-chart-line"></i><span>Analyzing data, images and files</span></li></ul></div></div><div class="col-sm-6"><div class="card p-3 h-100"><ul class="icon-list mb-0"><li><i class="bi bi-translate"></i><span>Translating between languages</span></li></ul></div></div></div></div>
-</div></section>
-<section class="mb-5 pb-lg-4"><h2 class="mb-2">Who is it <em>for?</em></h2><p>Anyone can use Claude, including:</p>
-<div class="mb-4"><span class="chip"><i class="bi bi-mortarboard"></i>Students</span><span class="chip"><i class="bi bi-briefcase"></i>Professionals</span><span class="chip"><i class="bi bi-terminal"></i>Programmers</span><span class="chip"><i class="bi bi-journal-text"></i>Teachers and researchers</span><span class="chip"><i class="bi bi-people"></i>Everyday users</span></div>
-<div class="row g-3"><div class="col-md-6 col-lg-3"><div class="card h-100 p-3"><ul class="icon-list mb-0"><li><i class="bi bi-book"></i><span><strong>Students</strong> get help with their studies.</span></li></ul></div></div><div class="col-md-6 col-lg-3"><div class="card h-100 p-3"><ul class="icon-list mb-0"><li><i class="bi bi-envelope"></i><span><strong>Workers</strong> write clear professional emails.</span></li></ul></div></div><div class="col-md-6 col-lg-3"><div class="card h-100 p-3"><ul class="icon-list mb-0"><li><i class="bi bi-braces"></i><span><strong>Software developers</strong> use Claude for writing, debugging, testing and refactoring code directly.</span></li></ul></div></div><div class="col-md-6 col-lg-3"><div class="card h-100 p-3"><ul class="icon-list mb-0"><li><i class="bi bi-robot"></i><span><strong>AI engineers</strong> build agents, MCP integrations and prompt evaluations with it.</span></li></ul></div></div></div></section>
-<section class="mb-5 pb-lg-4"><h2 class="mb-4">Meet the two <em>assistants</em></h2><div class="row g-4">
-<div class="col-md-6"><div class="card h-100 compare-card claude"><div class="card-body p-4"><h3 class="h4 compare-name">Claude</h3>
-<p>Claude comes from Anthropic, a company that puts a lot of weight on safety. It is best known for careful, natural writing and for handling long documents. Its newest top model, Claude Opus 5.5, came out in September 2026, and the family also includes the lighter Sonnet and Haiku models.</p>
-<p class="mb-0"><strong>Biggest gap:</strong> it cannot generate images.</p></div></div></div>
-<div class="col-md-6"><div class="card h-100 compare-card gpt"><div class="card-body p-4"><h3 class="h4 compare-name">ChatGPT</h3>
-<p>ChatGPT is made by OpenAI and is the assistant that made this whole trend famous. It does a bit of everything: text, images, voice conversations, coding help and custom tools. Its models now sit in the GPT-5 line, which has reached version 5.5.</p>
-<p class="mb-0"><strong>Biggest gap:</strong> its default writing can sound a little too eager to please.</p></div></div></div></div></section>
-<section class="mb-5 pb-lg-4"><div class="row align-items-center g-4 g-lg-5">
-<div class="col-lg-5"><figure class="m-0"><img src="images/ai-in-education.jpg" alt="A student using an AI assistant on a laptop in a library" class="img-fluid w-100 rounded-4" width="500" height="333" loading="lazy" style="max-height:360px;object-fit:cover"><figcaption>Students are one of the biggest groups using AI assistants.</figcaption></figure></div>
-<div class="col-lg-7"><h2>Why there is no clear <em>winner</em></h2>
-<p>Not long ago you could point to a feature and say only one of them had it. That is mostly over. ChatGPT now has Projects, Skills and computer use, and its canvas can show working React and HTML pages, which used to be a Claude trick. Claude has been adding things too, such as Claude Design for prototypes and Cowork for hands-off desktop tasks.</p>
-<p class="mb-0">So we stopped asking who is better overall and started asking who is better at which job.</p></div></div></section>
-<section class="mb-5 pb-lg-4"><h2 class="mb-4">Which one fits which <em>person?</em></h2><div class="row g-3">
-<div class="col-md-4"><div class="card h-100 p-4"><h3 class="h5">Essay and report writers</h3><p class="mb-0">Claude is the one most reviewers recommend. Its sentences vary more and it repeats itself less.</p></div></div>
-<div class="col-md-4"><div class="card h-100 p-4"><h3 class="h5">Creative and visual people</h3><p class="mb-0">ChatGPT wins on image creation and voice chat. Claude Design helps with app mockups, though.</p></div></div>
-<div class="col-md-4"><div class="card h-100 p-4"><h3 class="h5">Programmers</h3><p class="mb-0">It is close. Claude Code and OpenAI's Codex are the real workhorses, so test both on your own project.</p></div></div></div></section>
-<section class="mb-5 pb-lg-4"><h2 class="mb-4">Explore the <em>site</em></h2><div class="row g-3">
-<div class="col-md-6 col-lg-4"><div class="card hub-card"><i class="bi bi-layout-split"></i><h3><a class="stretched-link" href="features.html">Features</a></h3><p>Thirteen abilities compared one by one, with a verdict for each.</p></div></div><div class="col-md-6 col-lg-4"><div class="card hub-card"><i class="bi bi-mortarboard"></i><h3><a class="stretched-link" href="tutorial.html">Tutorial</a></h3><p>From creating an account to expert habits, with worked examples and a quiz.</p></div></div><div class="col-md-6 col-lg-4"><div class="card hub-card"><i class="bi bi-shield-check"></i><h3><a class="stretched-link" href="benefits.html">Benefits &amp; risks</a></h3><p>Advantages, limitations, privacy habits and a plan comparison table.</p></div></div><div class="col-md-6 col-lg-4"><div class="card hub-card"><i class="bi bi-ui-checks"></i><h3><a class="stretched-link" href="survey.html">Survey</a></h3><p>Fill in the Google Form we used for our project.</p></div></div><div class="col-md-6 col-lg-4"><div class="card hub-card"><i class="bi bi-bar-chart-line"></i><h3><a class="stretched-link" href="results.html">Results</a></h3><p>What 57 respondents told us, chart by chart.</p></div></div><div class="col-md-6 col-lg-4"><div class="card hub-card"><i class="bi bi-people"></i><h3><a class="stretched-link" href="about.html">About</a></h3><p>The team behind the project, our plan and our sources.</p></div></div></div></section>
-<section><div class="cta-band"><div class="blob b1"></div><div class="blob b2"></div><h2 class="mb-3">What our survey <em class="text-white">found</em></h2>
-<div class="row g-3 justify-content-center text-start mb-4"><div class="col-md-4"><div class="stat"><b class="count" data-to="57">0</b><span>students and other people responded</span></div></div>
-<div class="col-md-4"><div class="stat"><b class="count" data-to="61.4" data-dec="1" data-suffix="%">0</b><span>preferred Claude over ChatGPT</span></div></div>
-<div class="col-md-4"><div class="stat"><b class="count" data-to="7.1" data-dec="1" data-suffix=" / 10">0</b><span>average score for recommending Claude</span></div></div></div>
-<a href="results.html" class="btn btn-brand btn-lg me-2 mb-2">See all eight charts</a><a href="survey.html" class="btn btn-outline-light btn-lg mb-2">Add your answer</a></div></section>
-</div></main>
-<div class="container"><nav class="pager" aria-label="Previous and next page"><a class="next" href="features.html" rel="next"><small>Next: 13 abilities compared</small><b>Features &rarr;</b></a></nav></div>
-<footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-5"><h2>Claude Guide</h2><p class="mb-2">A university project that compares Claude (Anthropic) and ChatGPT (OpenAI). We are not connected to either company.</p><p class="mb-0">Menus, plans and model names change often, so always check the official sites for the latest details.</p></div><div class="col-6 col-lg-2"><h2>Learn</h2><ul><li><a href="index.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="tutorial.html">Tutorial</a></li><li><a href="benefits.html">Benefits &amp; risks</a></li></ul></div><div class="col-6 col-lg-2"><h2>Survey</h2><ul><li><a href="survey.html">Take the survey</a></li><li><a href="results.html">Results</a></li></ul></div><div class="col-lg-3"><h2>Project</h2><ul><li><a href="about.html">Team and sources</a></li><li>Applications of ICT, Fall 2026</li></ul></div></div></div></footer>
-<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/main.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Claude Guide</title>
+    <meta
+      name="description"
+      content="Claude vs ChatGPT: a student project comparing the two AI assistants, with a feature comparison, tutorial and survey results."
+    />
+    <link rel="icon" href="images/logo.png" type="image/png" />
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        var t =
+          localStorage.getItem("theme") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-bs-theme", t);
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="progress-top" aria-hidden="true"><span></span></div>
+    <a class="skip" href="#content">Skip to content</a>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"
+          ><img class="logo-mark" src="images/logo.png" alt="" width="44" height="44" /><span
+            >Claude Guide</span
+          ></a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="features.html">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tutorial.html">Tutorial</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="benefits.html">Benefits &amp; risks</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                >Survey <i class="bi bi-chevron-down small"></i
+              ></a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="survey.html">Take the survey</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="results.html">Results</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+                <i class="bi bi-moon-stars"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header class="home-hero">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="eyebrow"
+              ><span class="dot"></span>A student project: Claude vs ChatGPT</span
+            >
+            <h1>
+              Claude or ChatGPT? We tried both so you don't have to
+              <em>guess.</em>
+            </h1>
+            <p class="lead mt-3">
+              Millions of students and workers now lean on an AI assistant every day, and two names
+              come up again and again. For this project we read the reviews, tested the tools
+              ourselves and wrote down what actually differs between them.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="features.html" class="btn btn-brand btn-lg">Read the feature comparison</a
+              ><a href="tutorial.html" class="btn btn-outline-brand btn-lg"
+                >Learn how to use them</a
+              >
+            </div>
+            <ul class="hero-stats list-unstyled">
+              <li><b class="count" data-to="13">0</b><span>features compared</span></li>
+              <li><b class="count" data-to="11">0</b><span>tutorial steps</span></li>
+              <li><b class="count" data-to="57">0</b><span>survey responses</span></li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <figure class="hero-fig">
+                <img
+                  src="images/claude_ChatGPT.jpg"
+                  alt="A laptop screen split in two, with Claude on the left and ChatGPT on the right"
+                  class="hero-img"
+                  width="1200"
+                  height="675"
+                />
+                <figcaption>
+                  Claude and ChatGPT side by side, the comparison at the heart of this project.
+                </figcaption>
+              </figure>
+              <span class="chip-float"><i class="bi bi-stars"></i>13 features compared</span>
+              <aside class="insight-card" aria-label="Survey snapshot">
+                <div class="ic-head">
+                  <strong>Survey snapshot</strong><span class="pill">57 responses</span>
+                </div>
+                <div class="ic-row"><span>Have used Claude</span><b>91.2%</b></div>
+                <div class="track">
+                  <span class="fill" data-w="91.2"></span>
+                </div>
+                <div class="ic-row"><span>Prefer Claude</span><b>61.4%</b></div>
+                <div class="track">
+                  <span class="fill" data-w="61.4"></span>
+                </div>
+                <div class="ic-row"><span>Recommend score</span><b>7.1 / 10</b></div>
+                <div class="track"><span class="fill" data-w="71"></span></div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="marquee" role="group" aria-label="Topics covered on this site">
+        <div class="marquee-track">
+          <span>Models</span><span>Writing</span><span>Coding</span><span>Files</span
+          ><span>Search</span><span>Images</span><span>Voice</span><span>Projects and memory</span
+          ><span>Artifacts</span><span>Agents</span><span>Connected apps</span><span>Plans</span
+          ><span>Privacy</span><span aria-hidden="true">Models</span
+          ><span aria-hidden="true">Writing</span><span aria-hidden="true">Coding</span
+          ><span aria-hidden="true">Files</span><span aria-hidden="true">Search</span
+          ><span aria-hidden="true">Images</span><span aria-hidden="true">Voice</span
+          ><span aria-hidden="true">Projects and memory</span
+          ><span aria-hidden="true">Artifacts</span><span aria-hidden="true">Agents</span
+          ><span aria-hidden="true">Connected apps</span><span aria-hidden="true">Plans</span
+          ><span aria-hidden="true">Privacy</span>
+        </div>
+      </div>
+      <div class="container my-5 pt-lg-4">
+        <section class="mb-5 pb-lg-4">
+          <div class="row g-4 g-lg-5 align-items-start">
+            <div class="col-lg-6">
+              <span class="eyebrow">Introduction</span>
+              <h2 class="mb-3">What is <em>Claude?</em></h2>
+              <p>
+                Claude is an artificial intelligence (AI) assistant developed by an American AI
+                company,
+                <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>. It
+                is a large language model, which means it has been trained on a large amount of data
+                so that it can understand questions and reply in natural human language.
+              </p>
+              <p>
+                You talk to Claude just like you talk to a person. It can explain ideas, write text
+                and write computer code. Claude is available on the web, in mobile and desktop apps,
+                and through an API for developers.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="card p-3 h-100">
+                    <ul class="icon-list mb-0">
+                      <li>
+                        <i class="bi bi-lightbulb"></i
+                        ><span>Answering questions and explaining difficult topics</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="card p-3 h-100">
+                    <ul class="icon-list mb-0">
+                      <li>
+                        <i class="bi bi-pencil-square"></i
+                        ><span>Writing and editing essays, reports and emails</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="card p-3 h-100">
+                    <ul class="icon-list mb-0">
+                      <li>
+                        <i class="bi bi-code-slash"></i
+                        ><span>Writing, fixing and explaining computer code</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="card p-3 h-100">
+                    <ul class="icon-list mb-0">
+                      <li>
+                        <i class="bi bi-file-earmark-text"></i
+                        ><span>Summarizing lengthy documents</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="card p-3 h-100">
+                    <ul class="icon-list mb-0">
+                      <li>
+                        <i class="bi bi-bar-chart-line"></i
+                        ><span>Analyzing data, images and files</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="card p-3 h-100">
+                    <ul class="icon-list mb-0">
+                      <li>
+                        <i class="bi bi-translate"></i><span>Translating between languages</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="mb-5 pb-lg-4">
+          <h2 class="mb-2">Who is it <em>for?</em></h2>
+          <p>Anyone can use Claude, including:</p>
+          <div class="mb-4">
+            <span class="chip"><i class="bi bi-mortarboard"></i>Students</span
+            ><span class="chip"><i class="bi bi-briefcase"></i>Professionals</span
+            ><span class="chip"><i class="bi bi-terminal"></i>Programmers</span
+            ><span class="chip"><i class="bi bi-journal-text"></i>Teachers and researchers</span
+            ><span class="chip"><i class="bi bi-people"></i>Everyday users</span>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <ul class="icon-list mb-0">
+                  <li>
+                    <i class="bi bi-book"></i
+                    ><span><strong>Students</strong> get help with their studies.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <ul class="icon-list mb-0">
+                  <li>
+                    <i class="bi bi-envelope"></i
+                    ><span><strong>Workers</strong> write clear professional emails.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <ul class="icon-list mb-0">
+                  <li>
+                    <i class="bi bi-braces"></i
+                    ><span
+                      ><strong>Software developers</strong> use Claude for writing, debugging,
+                      testing and refactoring code directly.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <ul class="icon-list mb-0">
+                  <li>
+                    <i class="bi bi-robot"></i
+                    ><span
+                      ><strong>AI engineers</strong> build agents, MCP integrations and prompt
+                      evaluations with it.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="mb-5 pb-lg-4">
+          <h2 class="mb-4">Meet the two <em>assistants</em></h2>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card h-100 compare-card claude">
+                <div class="card-body p-4">
+                  <h3 class="h4 compare-name">Claude</h3>
+                  <p>
+                    Claude comes from Anthropic, a company that puts a lot of weight on safety. It
+                    is best known for careful, natural writing and for handling long documents. Its
+                    newest top model, Claude Opus 5.5, came out in September 2026, and the family
+                    also includes the lighter Sonnet and Haiku models.
+                  </p>
+                  <p class="mb-0"><strong>Biggest gap:</strong> it cannot generate images.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100 compare-card gpt">
+                <div class="card-body p-4">
+                  <h3 class="h4 compare-name">ChatGPT</h3>
+                  <p>
+                    ChatGPT is made by OpenAI and is the assistant that made this whole trend
+                    famous. It does a bit of everything: text, images, voice conversations, coding
+                    help and custom tools. Its models now sit in the GPT-5 line, which has reached
+                    version 5.5.
+                  </p>
+                  <p class="mb-0">
+                    <strong>Biggest gap:</strong> its default writing can sound a little too eager
+                    to please.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="mb-5 pb-lg-4">
+          <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-5">
+              <figure class="m-0">
+                <img
+                  src="images/ai-in-education.jpg"
+                  alt="A student using an AI assistant on a laptop in a library"
+                  class="img-fluid w-100 rounded-4"
+                  width="500"
+                  height="333"
+                  loading="lazy"
+                  style="max-height: 360px; object-fit: cover"
+                />
+                <figcaption>Students are one of the biggest groups using AI assistants.</figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-7">
+              <h2>Why there is no clear <em>winner</em></h2>
+              <p>
+                Not long ago you could point to a feature and say only one of them had it. That is
+                mostly over. ChatGPT now has Projects, Skills and computer use, and its canvas can
+                show working React and HTML pages, which used to be a Claude trick. Claude has been
+                adding things too, such as Claude Design for prototypes and Cowork for hands-off
+                desktop tasks.
+              </p>
+              <p class="mb-0">
+                So we stopped asking who is better overall and started asking who is better at which
+                job.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="mb-5 pb-lg-4">
+          <h2 class="mb-4">Which one fits which <em>person?</em></h2>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="card h-100 p-4">
+                <h3 class="h5">Essay and report writers</h3>
+                <p class="mb-0">
+                  Claude is the one most reviewers recommend. Its sentences vary more and it repeats
+                  itself less.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100 p-4">
+                <h3 class="h5">Creative and visual people</h3>
+                <p class="mb-0">
+                  ChatGPT wins on image creation and voice chat. Claude Design helps with app
+                  mockups, though.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100 p-4">
+                <h3 class="h5">Programmers</h3>
+                <p class="mb-0">
+                  It is close. Claude Code and OpenAI's Codex are the real workhorses, so test both
+                  on your own project.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="mb-5 pb-lg-4">
+          <h2 class="mb-4">Explore the <em>site</em></h2>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+              <div class="card hub-card">
+                <i class="bi bi-layout-split"></i>
+                <h3>
+                  <a class="stretched-link" href="features.html">Features</a>
+                </h3>
+                <p>Thirteen abilities compared one by one, with a verdict for each.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card hub-card">
+                <i class="bi bi-mortarboard"></i>
+                <h3>
+                  <a class="stretched-link" href="tutorial.html">Tutorial</a>
+                </h3>
+                <p>From creating an account to expert habits, with worked examples and a quiz.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card hub-card">
+                <i class="bi bi-shield-check"></i>
+                <h3>
+                  <a class="stretched-link" href="benefits.html">Benefits &amp; risks</a>
+                </h3>
+                <p>Advantages, limitations, privacy habits and a plan comparison table.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card hub-card">
+                <i class="bi bi-ui-checks"></i>
+                <h3><a class="stretched-link" href="survey.html">Survey</a></h3>
+                <p>Fill in the Google Form we used for our project.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card hub-card">
+                <i class="bi bi-bar-chart-line"></i>
+                <h3>
+                  <a class="stretched-link" href="results.html">Results</a>
+                </h3>
+                <p>What 57 respondents told us, chart by chart.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card hub-card">
+                <i class="bi bi-people"></i>
+                <h3><a class="stretched-link" href="about.html">About</a></h3>
+                <p>The team behind the project, our plan and our sources.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="cta-band">
+            <div class="blob b1"></div>
+            <div class="blob b2"></div>
+            <h2 class="mb-3">What our survey <em class="text-white">found</em></h2>
+            <div class="row g-3 justify-content-center text-start mb-4">
+              <div class="col-md-4">
+                <div class="stat">
+                  <b class="count" data-to="57">0</b
+                  ><span>students and other people responded</span>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="stat">
+                  <b class="count" data-to="61.4" data-dec="1" data-suffix="%">0</b
+                  ><span>preferred Claude over ChatGPT</span>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="stat">
+                  <b class="count" data-to="7.1" data-dec="1" data-suffix=" / 10">0</b
+                  ><span>average score for recommending Claude</span>
+                </div>
+              </div>
+            </div>
+            <a href="results.html" class="btn btn-brand btn-lg me-2 mb-2">See all eight charts</a
+            ><a href="survey.html" class="btn btn-outline-light btn-lg mb-2">Add your answer</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div class="container">
+      <nav class="pager" aria-label="Previous and next page">
+        <a class="next" href="features.html" rel="next"
+          ><small>Next: 13 abilities compared</small><b>Features &rarr;</b></a
+        >
+      </nav>
+    </div>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <h2>Claude Guide</h2>
+            <p class="mb-2">
+              A university project that compares Claude (Anthropic) and ChatGPT (OpenAI). We are not
+              connected to either company.
+            </p>
+            <p class="mb-0">
+              Menus, plans and model names change often, so always check the official sites for the
+              latest details.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h2>Learn</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="tutorial.html">Tutorial</a></li>
+              <li><a href="benefits.html">Benefits &amp; risks</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h2>Survey</h2>
+            <ul>
+              <li><a href="survey.html">Take the survey</a></li>
+              <li><a href="results.html">Results</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h2>Project</h2>
+            <ul>
+              <li><a href="about.html">Team and sources</a></li>
+              <li>Applications of ICT, Fall 2026</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>

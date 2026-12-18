@@ -19,15 +19,15 @@ The website explains:
 
 ## Website Pages
 
-| Page | Description |
-| --- | --- |
-| [Home](index.html) | Project introduction, survey highlights, and site navigation |
-| [Features](features.html) | Side-by-side comparison of Claude and ChatGPT features |
-| [Tutorial](tutorial.html) | Step-by-step guide with examples and an interactive quiz |
+| Page                                | Description                                                     |
+| ----------------------------------- | --------------------------------------------------------------- |
+| [Home](index.html)                  | Project introduction, survey highlights, and site navigation    |
+| [Features](features.html)           | Side-by-side comparison of Claude and ChatGPT features          |
+| [Tutorial](tutorial.html)           | Step-by-step guide with examples and an interactive quiz        |
 | [Benefits and Risks](benefits.html) | Advantages, limitations, security guidance, and plan comparison |
-| [Survey](survey.html) | Embedded Google Form and QR code for participation |
-| [Results](results.html) | Eight charts and interpretations from 57 survey responses |
-| [About](about.html) | Team information, project plan, and research sources |
+| [Survey](survey.html)               | Embedded Google Form and QR code for participation              |
+| [Results](results.html)             | Eight charts and interpretations from 57 survey responses       |
+| [About](about.html)                 | Team information, project plan, and research sources            |
 
 ## Key Features
 
@@ -82,6 +82,32 @@ npx serve .
 ```
 
 A local server is recommended because it provides consistent relative asset paths and a closer production-like environment.
+
+## Development
+
+Install the formatting tool once:
+
+```powershell
+npm install
+```
+
+Format the source files:
+
+```powershell
+npm run format
+```
+
+Check formatting without changing files:
+
+```powershell
+npm run format:check
+```
+
+Start the local server through the project script:
+
+```powershell
+npm run serve
+```
 
 ## Project Structure
 
